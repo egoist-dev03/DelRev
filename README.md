@@ -71,7 +71,7 @@
 | 이름 | 권⁠예⁠진 | 김⁠도⁠연 | 김⁠도⁠현 | 이⁠종⁠하 |
 |:---:|:---:|:---:|:---:|:---:|
 |역할| Client Dev<br/> UI/UX Design | Graphic Design | Client Dev | Client Dev <br/> Sound Design |
-| Github | <a href="https://github.com/yejinkw"><img src="https://github.com/yejinkw.png" width="80" alt="GitHub Profile" /></a> | <a href="https://github.com/doyeon112"><img src="https://github.com/doyeon112.png" width="80" alt="GitHub Profile" /></a> | <a href="https://github.com/hitori839"><img src="https://github.com/hitori839.png" width="80" alt="GitHub Profile" /></a> | <a href="https://github.com/bell-ha"><img src="https://github.com/bell-ha.png" width="80" alt="GitHub Profile" /></a> |
+| Github | <a href="https://github.com/yejinkw"><img src="https://github.com/yejinkw.png" width="80" alt="GitHub Profile" /></a> | <a href="https://github.com/doyeon112"><img src="https://github.com/doyeon112.png" width="80" alt="GitHub Profile" /></a> | <a href="https://github.com/egoist-dev03"><img src="https://github.com/egoist-dev03.png" width="80" alt="GitHub Profile" /></a> | <a href="https://github.com/bell-ha"><img src="https://github.com/bell-ha.png" width="80" alt="GitHub Profile" /></a> |
 
 ---
 
@@ -638,7 +638,7 @@ Assets/
 ### 실행
 
 ```bash
-git clone https://github.com/hitori839/DelRev.git
+git clone https://github.com/egoist-dev03/DelRev.git
 ```
 
 1. Unity Hub에서 `DelRev` 폴더를 프로젝트로 연다 (2022.3.47f1)
